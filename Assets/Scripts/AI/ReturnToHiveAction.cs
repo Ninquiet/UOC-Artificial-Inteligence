@@ -2,9 +2,11 @@ using System;
 using Unity.Behavior;
 using Unity.Properties;
 
-[Serializable, GeneratePropertyBag]
+[assembly: GeneratePropertyBagsForType(typeof(ReturnToHiveAction))]
+
+[Serializable]
 [NodeDescription(name: "Return To Hive", story: "Return to the hive", category: "Action/Hive", id: "c781b7cfd73d4ae8bf1095cc601ea91e")]
-public partial class ReturnToHiveAction : Unity.Behavior.Action
+public sealed class ReturnToHiveAction : Unity.Behavior.Action
 {
     private BeeLeader leader;
 

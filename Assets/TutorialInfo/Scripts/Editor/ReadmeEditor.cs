@@ -1,5 +1,3 @@
-﻿using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEditor;
 using System;
@@ -111,7 +109,7 @@ public class ReadmeEditor : Editor
             {
 
                 GUILayout.FlexibleSpace();
-                GUILayout.Label(readme.title, TitleStyle);
+                GUILayout.Label(readme.title, m_TitleStyle);
                 GUILayout.FlexibleSpace();
             }
             GUILayout.EndVertical();
@@ -128,27 +126,18 @@ public class ReadmeEditor : Editor
         foreach (var section in readme.sections)
         {
             if (!string.IsNullOrEmpty(section.heading))
-            {
-                GUILayout.Label(section.heading, HeadingStyle);
-            }
+                GUILayout.Label(section.heading, m_HeadingStyle);
 
             if (!string.IsNullOrEmpty(section.text))
-            {
-                GUILayout.Label(section.text, BodyStyle);
-            }
+                GUILayout.Label(section.text, m_BodyStyle);
 
-            if (!string.IsNullOrEmpty(section.linkText))
-            {
-                if (LinkLabel(new GUIContent(section.linkText)))
-                {
-                    Application.OpenURL(section.url);
-                }
-            }
+            if (!string.IsNullOrEmpty(section.linkText) && LinkLabel(new GUIContent(section.linkText)))
+                Application.OpenURL(section.url);
 
             GUILayout.Space(k_Space);
         }
 
-        if (GUILayout.Button("Remove Readme Assets", ButtonStyle))
+        if (GUILayout.Button("Remove Readme Assets", m_ButtonStyle))
         {
             RemoveTutorial();
         }
@@ -156,45 +145,15 @@ public class ReadmeEditor : Editor
 
     bool m_Initialized;
 
-    GUIStyle LinkStyle
-    {
-        get { return m_LinkStyle; }
-    }
+    [SerializeField] private GUIStyle m_LinkStyle;
 
-    [SerializeField]
-    GUIStyle m_LinkStyle;
+    [SerializeField] private GUIStyle m_TitleStyle;
 
-    GUIStyle TitleStyle
-    {
-        get { return m_TitleStyle; }
-    }
+    [SerializeField] private GUIStyle m_HeadingStyle;
 
-    [SerializeField]
-    GUIStyle m_TitleStyle;
+    [SerializeField] private GUIStyle m_BodyStyle;
 
-    GUIStyle HeadingStyle
-    {
-        get { return m_HeadingStyle; }
-    }
-
-    [SerializeField]
-    GUIStyle m_HeadingStyle;
-
-    GUIStyle BodyStyle
-    {
-        get { return m_BodyStyle; }
-    }
-
-    [SerializeField]
-    GUIStyle m_BodyStyle;
-
-    GUIStyle ButtonStyle
-    {
-        get { return m_ButtonStyle; }
-    }
-
-    [SerializeField]
-    GUIStyle m_ButtonStyle;
+    [SerializeField] private GUIStyle m_ButtonStyle;
 
     void Init()
     {
@@ -214,8 +173,6 @@ public class ReadmeEditor : Editor
 
         m_LinkStyle = new GUIStyle(m_BodyStyle);
         m_LinkStyle.wordWrap = false;
-
-        // Match selection color which works nicely for both light and dark skins
         m_LinkStyle.normal.textColor = new Color(0x00 / 255f, 0x78 / 255f, 0xDA / 255f, 1f);
         m_LinkStyle.stretchWidth = false;
 
@@ -227,16 +184,16 @@ public class ReadmeEditor : Editor
 
     bool LinkLabel(GUIContent label, params GUILayoutOption[] options)
     {
-        var position = GUILayoutUtility.GetRect(label, LinkStyle, options);
+        var position = GUILayoutUtility.GetRect(label, m_LinkStyle, options);
 
         Handles.BeginGUI();
-        Handles.color = LinkStyle.normal.textColor;
+        Handles.color = m_LinkStyle.normal.textColor;
         Handles.DrawLine(new Vector3(position.xMin, position.yMax), new Vector3(position.xMax, position.yMax));
         Handles.color = Color.white;
         Handles.EndGUI();
 
         EditorGUIUtility.AddCursorRect(position, MouseCursor.Link);
 
-        return GUI.Button(position, label, LinkStyle);
+        return GUI.Button(position, label, m_LinkStyle);
     }
 }

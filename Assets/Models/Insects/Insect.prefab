@@ -341,8 +341,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3d2b3390aa99d4343b26a9d7ca61bfa4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlockAgent
-  speed: 1.4
-  turnSpeed: 4
+  speed: 1.8
+  turnSpeed: 6
   leftWing: {fileID: 3888585949502778408}
   rightWing: {fileID: 7612797798209704079}
 --- !u!208 &6120871290493878244

@@ -9,6 +9,9 @@ public sealed class BeeLeader : MonoBehaviour
     [SerializeField, Min(0.5f)] private float releaseRadius = 6f;
     [SerializeField, Min(0.5f)] private float maximumChaseDistance = 7f;
 
+    [SerializeField, Min(0.1f)] private float orbitRadius = 1.2f;
+    [SerializeField, Min(0.1f)] private float orbitSpeed = 1.8f;
+
     private FlockAgent flight;
 
     public Transform Target { get; private set; }
@@ -51,7 +54,10 @@ public sealed class BeeLeader : MonoBehaviour
 
     public void Chase()
     {
-        MoveTo(new Vector3(Target.position.x, hive.position.y, Target.position.z), 0.8f);
+        float angle = Time.time * orbitSpeed;
+        Vector3 offset = new Vector3(Mathf.Cos(angle), 0f, Mathf.Sin(angle)) * orbitRadius;
+        Vector3 destination = new Vector3(Target.position.x, hive.position.y, Target.position.z) + offset;
+        MoveTo(destination, 0.2f);
     }
 
     public bool ReturnHome()
@@ -69,7 +75,7 @@ public sealed class BeeLeader : MonoBehaviour
         Vector3 direction = destination - transform.position;
         if (direction.sqrMagnitude <= stoppingDistance * stoppingDistance)
         {
-            flight.Move(0f);
+            flight.FlapWings();
             return true;
         }
 

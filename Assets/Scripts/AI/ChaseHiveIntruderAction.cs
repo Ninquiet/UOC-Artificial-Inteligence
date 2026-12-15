@@ -2,9 +2,11 @@ using System;
 using Unity.Behavior;
 using Unity.Properties;
 
-[Serializable, GeneratePropertyBag]
+[assembly: GeneratePropertyBagsForType(typeof(ChaseHiveIntruderAction))]
+
+[Serializable]
 [NodeDescription(name: "Chase Hive Intruder", story: "Chase a guard near the hive", category: "Action/Hive", id: "7b31ac2f06c84345b8bd016a6794c02d")]
-public partial class ChaseHiveIntruderAction : Unity.Behavior.Action
+public sealed class ChaseHiveIntruderAction : Unity.Behavior.Action
 {
     private BeeLeader leader;
 

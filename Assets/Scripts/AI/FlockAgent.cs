@@ -7,6 +7,10 @@ public sealed class FlockAgent : MonoBehaviour
     [SerializeField] private Transform leftWing;
     [SerializeField] private Transform rightWing;
 
+    private const float GoldenAngle = 2.399963f;
+    private const float WingSpeed = 35f;
+    private const float WingAmplitude = 35f;
+
     private Vector3 targetDirection;
     private Quaternion leftWingRestRotation;
     private Quaternion rightWingRestRotation;
@@ -24,7 +28,7 @@ public sealed class FlockAgent : MonoBehaviour
 
     public void Initialize(int index)
     {
-        flightPhase = index * 2.399963f;
+        flightPhase = index * GoldenAngle;
         Velocity = new Vector3(Mathf.Cos(flightPhase), Mathf.Sin(flightPhase * 1.7f) * 0.2f, Mathf.Sin(flightPhase)).normalized * speed;
         targetDirection = Velocity.normalized;
     }
@@ -44,7 +48,12 @@ public sealed class FlockAgent : MonoBehaviour
         if (Velocity.sqrMagnitude > 0.001f)
             transform.rotation = Quaternion.LookRotation(Velocity, Vector3.up);
 
-        float wingAngle = Mathf.Sin(Time.time * 35f + flightPhase) * 35f;
+        FlapWings();
+    }
+
+    public void FlapWings()
+    {
+        float wingAngle = Mathf.Sin(Time.time * WingSpeed + flightPhase) * WingAmplitude;
         if (leftWing != null)
             leftWing.localRotation = leftWingRestRotation * Quaternion.Euler(0f, 0f, wingAngle);
         if (rightWing != null)
