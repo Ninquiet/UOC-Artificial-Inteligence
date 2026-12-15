@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4958386801939464693
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 915531124729717892, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5750954236622927671, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: m_Name
+      value: BeeLeader
+      objectReference: {fileID: 0}
+    - target: {fileID: 6107854622708422367, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: dac0b0587aca637409aa984b3c9b4c49, type: 2}
+    - target: {fileID: 6349422461471982494, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: speed
+      value: 2.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 6349422461471982494, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      propertyPath: turnSpeed
+      value: 6
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5750954236622927671, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7314738783203306626}
+    - targetCorrespondingSourceObject: {fileID: 5750954236622927671, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7151096392417809115}
+  m_SourcePrefab: {fileID: 100100000, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+--- !u!1 &792850061401372354 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5750954236622927671, guid: 4bd3c88a933094d44bbaf64197f8852c, type: 3}
+  m_PrefabInstance: {fileID: 4958386801939464693}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7314738783203306626
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 792850061401372354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15ab38c017d31214aa63a1f5cbfe0ed3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BeeLeader
+  hive: {fileID: 0}
+  guards: []
+  detectionRadius: 4
+  releaseRadius: 6
+  maximumChaseDistance: 7
+--- !u!114 &7151096392417809115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 792850061401372354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphAgent
+  m_Graph: {fileID: 6515294806349797935, guid: a98023008c987554e89686ff86be5bae, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 2592890648256315487
+  m_OriginalGraph: {fileID: 6515294806349797935, guid: a98023008c987554e89686ff86be5bae, type: 2}
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 2592890648256315487
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 792850061401372354}

@@ -1,0 +1,407 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7849262147172389184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c02bb70996b49eba31d0c206e28da24, type: 3}
+  m_Name: BeeLeader Blackboard
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.RuntimeBlackboardAsset
+  VersionTimestamp: 639328683698225483
+  AssetID:
+    m_Value0: 0
+    m_Value1: 0
+  m_Blackboard:
+    m_Variables:
+    - rid: 2592890648256315457
+  m_SharedBlackboardVariableGuids: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2592890648256315457
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bad8f2220607dac4db5082ff333fafb8, type: 3}
+  m_Name: BeeLeader
+  m_EditorClassIdentifier: Unity.Behavior.Authoring::Unity.Behavior.BehaviorAuthoringGraph
+  Blackboard: {fileID: 784152658273671463}
+  m_Description: 
+  m_Nodes:
+  - rid: 2592890648256315458
+  - rid: 2592890648256315466
+  - rid: 2592890648256315467
+  - rid: 2592890648256315468
+  m_VersionTimestamp: 639328683703169315
+  m_SerializedVersion: 3
+  m_DebugInfo: {fileID: 8667104380967811002}
+  m_RuntimeGraph: {fileID: 6515294806349797935}
+  AssetID:
+    m_Value0: 6085938198526263465
+    m_Value1: 12563845072502036200
+  Story:
+    Story: 
+    StoryVariableNames: []
+    Variables: []
+  m_NodeModelsInfo:
+  - Name: On Start
+    Story: 
+    RuntimeTypeString: Unity.Behavior.Start, Unity.Behavior, Version=0.0.0.0, Culture=neutral,
+      PublicKeyToken=null
+    RuntimeTypeID:
+      m_Value0: 3335272451348827663
+      m_Value1: 11549843281177505721
+    Variables: []
+    NamedChildren: []
+    IsPlaceholder: 0
+  - Name: Try In Order
+    Story: 
+    RuntimeTypeString: Unity.Behavior.SelectorComposite, Unity.Behavior, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+    RuntimeTypeID:
+      m_Value0: 11477120919463386923
+      m_Value1: 7730102824742023565
+    Variables: []
+    NamedChildren: []
+    IsPlaceholder: 0
+  - Name: Chase Hive Intruder
+    Story: Chase a guard near the hive
+    RuntimeTypeString: ChaseHiveIntruderAction, Assembly-CSharp, Version=0.0.0.0,
+      Culture=neutral, PublicKeyToken=null
+    RuntimeTypeID:
+      m_Value0: 4991052740951814523
+      m_Value1: 3296798099116244408
+    Variables: []
+    NamedChildren: []
+    IsPlaceholder: 0
+  - Name: Return To Hive
+    Story: Return to the hive
+    RuntimeTypeString: ReturnToHiveAction, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+      PublicKeyToken=null
+    RuntimeTypeID:
+      m_Value0: 16738258962188042695
+      m_Value1: 2209330493299953855
+    Variables: []
+    NamedChildren: []
+    IsPlaceholder: 0
+  m_Blackboards: []
+  m_MainBlackboardAuthoringAsset: {fileID: 784152658273671463}
+  m_CommandBuffer:
+    m_Commands: []
+  m_SubgraphsInfo: []
+  m_BlackboardMissingManagedRef: 0
+  m_GraphMissingManagedRef: 0
+  m_HasMissingTypeInManagedRef: 0
+  m_EnumDependencyCache:
+    Entries: []
+  references:
+    version: 2
+    RefIds:
+    - rid: 2592890648256315458
+      type: {class: StartNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
+      data:
+        Position: {x: 0, y: 0}
+        ID:
+          m_Value0: 14096598526647424491
+          m_Value1: 15155478889017754410
+        Parents: []
+        PortModels:
+        - rid: 2592890648256315459
+        NodeType:
+          m_SerializableType: Unity.Behavior.Start, Unity.Behavior, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        NodeTypeID:
+          m_Value0: 3335272451348827663
+          m_Value1: 11549843281177505721
+        m_FieldValues: []
+        Repeat: 1
+        AllowMultipleRepeatsPerTick: 0
+    - rid: 2592890648256315459
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: OutputPort
+        m_PortDataFlowType: 1
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315458
+        m_Connections:
+        - rid: 2592890648256315469
+    - rid: 2592890648256315466
+      type: {class: CompositeNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
+      data:
+        Position: {x: 0, y: 140}
+        ID:
+          m_Value0: 7686384058807323661
+          m_Value1: 6219686587804394652
+        Parents: []
+        PortModels:
+        - rid: 2592890648256315469
+        - rid: 2592890648256315470
+        NodeType:
+          m_SerializableType: Unity.Behavior.SelectorComposite, Unity.Behavior, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        NodeTypeID:
+          m_Value0: 11477120919463386923
+          m_Value1: 7730102824742023565
+        m_FieldValues: []
+    - rid: 2592890648256315467
+      type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
+      data:
+        Position: {x: -210, y: 310}
+        ID:
+          m_Value0: 13149966708927603213
+          m_Value1: 7512344586610274451
+        Parents: []
+        PortModels:
+        - rid: 2592890648256315471
+        - rid: 2592890648256315472
+        NodeType:
+          m_SerializableType: ChaseHiveIntruderAction, Assembly-CSharp, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        NodeTypeID:
+          m_Value0: 4991052740951814523
+          m_Value1: 3296798099116244408
+        m_FieldValues: []
+    - rid: 2592890648256315468
+      type: {class: ActionNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
+      data:
+        Position: {x: 210, y: 310}
+        ID:
+          m_Value0: 14657131399829134520
+          m_Value1: 15314184576496025866
+        Parents: []
+        PortModels:
+        - rid: 2592890648256315473
+        - rid: 2592890648256315474
+        NodeType:
+          m_SerializableType: ReturnToHiveAction, Assembly-CSharp, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        NodeTypeID:
+          m_Value0: 16738258962188042695
+          m_Value1: 2209330493299953855
+        m_FieldValues: []
+    - rid: 2592890648256315469
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: InputPort
+        m_PortDataFlowType: 0
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315466
+        m_Connections:
+        - rid: 2592890648256315459
+    - rid: 2592890648256315470
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: OutputPort
+        m_PortDataFlowType: 1
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315466
+        m_Connections:
+        - rid: 2592890648256315471
+        - rid: 2592890648256315473
+    - rid: 2592890648256315471
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: InputPort
+        m_PortDataFlowType: 0
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315467
+        m_Connections:
+        - rid: 2592890648256315470
+    - rid: 2592890648256315472
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: OutputPort
+        m_PortDataFlowType: 1
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315467
+        m_Connections: []
+    - rid: 2592890648256315473
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: InputPort
+        m_PortDataFlowType: 0
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315468
+        m_Connections:
+        - rid: 2592890648256315470
+    - rid: 2592890648256315474
+      type: {class: PortModel, ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        m_Name: OutputPort
+        m_PortDataFlowType: 1
+        m_IsFloating: 0
+        m_NodeModel:
+          rid: 2592890648256315468
+        m_Connections: []
+--- !u!114 &784152658273671463
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2dd922ae02c94c87a66e46a10a7319b9, type: 3}
+  m_Name: BeeLeader Blackboard
+  m_EditorClassIdentifier: Unity.Behavior.Authoring::Unity.Behavior.BehaviorBlackboardAuthoringAsset
+  AssetID:
+    m_Value0: 0
+    m_Value1: 0
+  m_Variables:
+  - rid: 2592890648256315460
+  m_VersionTimestamp: 639328683698225483
+  m_CommandBuffer:
+    m_Commands: []
+  m_RuntimeBlackboardAsset: {fileID: -7849262147172389184}
+  references:
+    version: 2
+    RefIds:
+    - rid: 2592890648256315460
+      type: {class: 'TypedVariableModel`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior.GraphFramework, asm: Unity.Behavior.GraphFramework}
+      data:
+        ID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        IsExposed: 1
+        m_IsShared: 0
+        m_Value: {fileID: 0}
+--- !u!114 &6515294806349797935
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db920e62f70f420bb33c771449926fa4, type: 3}
+  m_Name: BeeLeader
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraph
+  Graphs:
+  - rid: 2592890648256315461
+  m_DebugInfo: {fileID: 8667104380967811002}
+  m_WasCompileWithPlaceholderNode: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 2592890648256315461
+      type: {class: BehaviorGraphModule, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        AuthoringAssetID:
+          m_Value0: 6085938198526263465
+          m_Value1: 12563845072502036200
+        m_DebugInfo: {fileID: 8667104380967811002}
+        BlackboardReference:
+          rid: 2592890648256315462
+        BlackboardGroupReferences: []
+        Root:
+          rid: 2592890648256315483
+        m_VersionTimestamp: 639328683703169315
+    - rid: 2592890648256315462
+      type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        m_Blackboard:
+          rid: 2592890648256315464
+        m_Source: {fileID: -7849262147172389184}
+    - rid: 2592890648256315464
+      type: {class: Blackboard, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        m_Variables:
+        - rid: 2592890648256315465
+    - rid: 2592890648256315465
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 0}
+    - rid: 2592890648256315483
+      type: {class: Start, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 14096598526647424491
+          m_Value1: 15155478889017754410
+        Graph:
+          rid: 2592890648256315461
+        m_Parent:
+          rid: -2
+        m_Child:
+          rid: 2592890648256315484
+        Repeat: 1
+        AllowMultipleRepeatsPerTick: 0
+    - rid: 2592890648256315484
+      type: {class: SelectorComposite, ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        ID:
+          m_Value0: 7686384058807323661
+          m_Value1: 6219686587804394652
+        Graph:
+          rid: 2592890648256315461
+        m_Parent:
+          rid: 2592890648256315483
+        m_Children:
+        - rid: 2592890648256315485
+        - rid: 2592890648256315486
+        m_RegisteredObservers: []
+    - rid: 2592890648256315485
+      type: {class: ChaseHiveIntruderAction, ns: , asm: Assembly-CSharp}
+      data:
+        ID:
+          m_Value0: 13149966708927603213
+          m_Value1: 7512344586610274451
+        Graph:
+          rid: 2592890648256315461
+        m_Parent:
+          rid: 2592890648256315484
+    - rid: 2592890648256315486
+      type: {class: ReturnToHiveAction, ns: , asm: Assembly-CSharp}
+      data:
+        ID:
+          m_Value0: 14657131399829134520
+          m_Value1: 15314184576496025866
+        Graph:
+          rid: 2592890648256315461
+        m_Parent:
+          rid: 2592890648256315484
+--- !u!114 &8667104380967811002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b27bb6d9a2c8d540a10dff10acc543e, type: 3}
+  m_Name: BeeLeader Debug Info
+  m_EditorClassIdentifier: Unity.Behavior::Unity.Behavior.BehaviorGraphDebugInfo
+  m_CodeBreakPointsList: []
